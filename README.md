@@ -11,6 +11,7 @@ Depo aynı zamanda bir **Claude Code plugin marketplace**'idir ve bilgisayarlar�
 | Bir paketten tek skill | Sadece o skill **kopyalanır**, orijinal LICENSE dosyasıyla |
 | Başkasının paketinin tamamı | `marketplace.json`'a **yönlendirme** kaydı (`source: github`) — kopyalanmaz, orijinalinden güncellenir |
 | Claude uygulamasının plugin dizininden kurulanlar | Claude hesabında kalır; aşağıdaki "Kurulu dış paketler" listesine yazılır |
+| Gizli tutulması gereken skill/agent'lar | Bu depoya girmez; ayrı **gizli** depoda tutulur |
 
 Her eklemede `plugin.json` ve `marketplace.json` içindeki `version` artırılır, ardından kurulum yapılır
 (Claude uygulaması bu depoyu kendisi güncellemiyor; kurulum betiği: `~/Documents/AI/Claude Code/Skill Yönetimi/eser-skills-guncelle.sh`).
@@ -40,7 +41,6 @@ Ya da `~/.claude/settings.json` içine `extraKnownMarketplaces` (eser-skills →
 
 | Skill | Ne yapar | Kaynak |
 |---|---|---|
-| home-automation-integrator | Ev otomasyonu entegratörü uzmanlığı (KNX, Zigbee, Matter, Home Assistant…) | Kendi yazdığım |
 | markitdown-donustur | Dosyaları MarkItDown ile Markdown'a çevirir | Kendi yazdığım |
 | firecrawl | Web'de arama, sayfa okuma, site tarama (Firecrawl CLI) | [firecrawl/skills](https://github.com/firecrawl/skills) · ISC |
 | playwright-cli | Tarayıcı otomasyonu ve Playwright testleri | [microsoft/playwright-cli](https://github.com/microsoft/playwright-cli) · Apache-2.0 |
