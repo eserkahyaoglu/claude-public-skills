@@ -146,7 +146,7 @@ npx skills init my-xyz-skill
 - **Hiçbir skill'i kendiliğinden kurma.** Step 6'daki `npx skills add ... -g -y` komutunu çalıştırma.
   Bulduğun skill'leri öner; kullanıcı her biri için ayrıca "evet" demeden hiçbir şey ekleme.
 - Onaylanan skill, `npx` ile değil, kullanıcının GitHub reposuna eklenir:
-  `eserkahyaoglu/claude-skills` → `plugins/eser-skills/skills/<skill-adı>/` (orijinal LICENSE dosyasıyla birlikte),
+  `eserkahyaoglu/claude-public-skills` → `plugins/eser-skills/skills/<skill-adı>/` (orijinal LICENSE dosyasıyla birlikte),
   ardından `plugin.json` ve `marketplace.json` içindeki `version` artırılır.
 - Önerilerini Türkçe sun; kullanıcının zaten yüklü olan skill'lerini ve iş alanını (CHRO, iş belgeleri,
   araştırma, ev otomasyonu) dikkate al.

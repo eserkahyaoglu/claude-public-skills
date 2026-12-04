@@ -1,4 +1,4 @@
-# claude-skills
+# claude-public-skills
 
 Eser'in Claude skill arşivi. Beğendiğim ve kendi yazdığım skill'ler burada toplanır.
 Depo aynı zamanda bir **Claude Code plugin marketplace**'idir ve bilgisayarlarımdaki skill kurulumlarının **tek kaynağıdır**.
@@ -11,7 +11,7 @@ Depo aynı zamanda bir **Claude Code plugin marketplace**'idir ve bilgisayarlar�
 | Bir paketten tek skill | Sadece o skill **kopyalanır**, orijinal LICENSE dosyasıyla |
 | Başkasının paketinin tamamı | `marketplace.json`'a **yönlendirme** kaydı (`source: github`) — kopyalanmaz, orijinalinden güncellenir |
 | Claude uygulamasının plugin dizininden kurulanlar | Claude hesabında kalır; aşağıdaki "Kurulu dış paketler" listesine yazılır |
-| Gizli tutulması gereken skill/agent'lar | Bu depoya girmez; ayrı **gizli** depoda tutulur |
+| Gizli tutulması gereken skill/agent'lar | Bu depoya girmez; ayrı **gizli** depoda (`claude-private-skills`) tutulur |
 
 Her eklemede `plugin.json` ve `marketplace.json` içindeki `version` artırılır, ardından kurulum yapılır
 (Claude uygulaması bu depoyu kendisi güncellemiyor; kurulum betiği: `~/Documents/AI/Claude Code/Skill Yönetimi/eser-skills-guncelle.sh`).
@@ -29,12 +29,12 @@ plugins/eser-skills/skills/<skill-adı>/SKILL.md
 **Claude Code:**
 
 ```
-/plugin marketplace add eserkahyaoglu/claude-skills
+/plugin marketplace add eserkahyaoglu/claude-public-skills
 /plugin install eser-skills@eser-skills
 /plugin install ui-ux-pro-max@eser-skills
 ```
 
-Ya da `~/.claude/settings.json` içine `extraKnownMarketplaces` (eser-skills → `eserkahyaoglu/claude-skills`) ve
+Ya da `~/.claude/settings.json` içine `extraKnownMarketplaces` (eser-skills → `eserkahyaoglu/claude-public-skills`) ve
 `enabledPlugins` (`eser-skills@eser-skills`, `ui-ux-pro-max@eser-skills`) kayıtları eklenir.
 
 ## eser-skills içindeki skill'ler
