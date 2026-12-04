@@ -12,6 +12,14 @@
       "source": "./plugins/eser-skills",
       "description": "Beğendiğim ve kendi yazdığım Claude skill'leri",
       "version": "1.6.0"
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "source": {
+        "source": "github",
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill"
+      },
+      "description": "Orijinal kaynaktan (nextlevelbuilder/ui-ux-pro-max-skill, MIT) yönlendirme: UI/UX tasarım bilgi bankası. Kopyalanmadı, orijinalinden güncellenir."
     }
   ]
 }
