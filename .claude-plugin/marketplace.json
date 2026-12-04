@@ -11,7 +11,7 @@
       "name": "eser-skills",
       "source": "./plugins/eser-skills",
       "description": "Beğendiğim ve kendi yazdığım Claude skill'leri",
-      "version": "1.3.0"
+      "version": "1.4.0"
     }
   ]
 }
