@@ -1,0 +1,17 @@
+{
+  "name": "eser-skills",
+  "owner": {
+    "name": "Eser Kahyaoglu"
+  },
+  "metadata": {
+    "description": "Eser'in Claude skill arşivi"
+  },
+  "plugins": [
+    {
+      "name": "eser-skills",
+      "source": "./plugins/eser-skills",
+      "description": "Beğendiğim ve kendi yazdığım Claude skill'leri",
+      "version": "1.0.0"
+    }
+  ]
+}
