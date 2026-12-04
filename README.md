@@ -36,3 +36,7 @@ ya da Claude'a "şu skill'i arşivimden ekle" diyerek linki ver.
 | Skill | Ne yapar | Kaynak |
 |---|---|---|
 | markitdown-donustur | Dosyaları MarkItDown ile Markdown'a çevirir | Kendi yazdığım |
+| firecrawl | Web'de arama, sayfa okuma, site tarama ve indirme (Firecrawl CLI) | [firecrawl/skills](https://github.com/firecrawl/skills) · ISC lisansı |
+| playwright-cli | Tarayıcı otomasyonu, ekran görüntüsü/video, Playwright testleri | [microsoft/playwright-cli](https://github.com/microsoft/playwright-cli) · Apache-2.0 lisansı |
+
+Not: Dışarıdan alınan skill'ler kaynak depodaki hâliyle, değiştirilmeden kopyalanmıştır. Firecrawl skill'i, bu arşivde olmayan diğer firecrawl-* skill'lerine de bağlantı verir.
